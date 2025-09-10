@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FruitDemo", "FruitDemo\FruitDemo.csproj", "{53D9FAA0-7558-415D-93D4-0160A5C17502}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53D9FAA0-7558-415D-93D4-0160A5C17502}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53D9FAA0-7558-415D-93D4-0160A5C17502}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53D9FAA0-7558-415D-93D4-0160A5C17502}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53D9FAA0-7558-415D-93D4-0160A5C17502}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3E080C37-BC1C-40C4-A988-6649E32DE833}
+	EndGlobalSection
+EndGlobal
